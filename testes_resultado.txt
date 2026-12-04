@@ -1,0 +1,8 @@
+test_convenio (test_agenda.TestAgenda.test_convenio) ... ok
+test_fluxo (test_agenda.TestAgenda.test_fluxo) ... ok
+test_horario_invalido (test_agenda.TestAgenda.test_horario_invalido) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
